@@ -1,4 +1,4 @@
-# poc-nestjs-metrics-prometheus-k8s
+# nestjs-metrics-prometheus-k8s
 
 > Production-ready reference architecture showcasing cloud-native observability in NestJS, featuring automated Prometheus metrics collection, correlation-tracked request logging, and Kubernetes cluster orchestration with Helm, Prometheus, and Grafana.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`nestjs-metrics-k8s` is an infrastructure-focused reference microservice designed to demonstrate end-to-end telemetry and observability patterns within modern containerized environments. Rather than implementing complex business domain models, the repository provides a battle-tested template for exposing standardized runtime metrics, generating end-to-end request tracing correlation IDs, and managing Kubernetes deployments using Helm charts with packaged upstream monitoring stacks.
+`nestjs-metrics-prometheus-k8s` is an infrastructure-focused reference microservice designed to demonstrate end-to-end telemetry and observability patterns within modern containerized environments. Rather than implementing complex business domain models, the repository provides a battle-tested template for exposing standardized runtime metrics, generating end-to-end request tracing correlation IDs, and managing Kubernetes deployments using Helm charts with packaged upstream monitoring stacks.
 
 * **Context:** Cloud-native observability proof-of-concept and deployment blueprint. Built to establish a standardized approach for monitoring NestJS applications running inside Kubernetes (Minikube / production clusters) with zero manual instrumentation overhead.
 * **Key Patterns:**
